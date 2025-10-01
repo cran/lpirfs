@@ -1,6 +1,6 @@
-423e83db35d8fe881af72eac89d4a57a *DESCRIPTION
+e08c44dedccbe599fe6432c865d0abaa *DESCRIPTION
 d69db1973d9c94e7e2bd36433e313962 *NAMESPACE
-8922aaafc553de0e3c7735093fb0da5d *NEWS.md
+6efc48b40e4715be35077d6a6639fe49 *NEWS.md
 4496f773c7029ed52172e6847e515959 *R/RcppExports.R
 3a924e1805ed680a6027b219eeb52ac5 *R/create_lags.R
 0b57d07d1bfa0ee63f6fc930bf3bb238 *R/create_lin_data.R
@@ -12,7 +12,7 @@ d69db1973d9c94e7e2bd36433e313962 *NAMESPACE
 fb5721a6ac895830d818b1239b1366c4 *R/get_robust_cov_panel.R
 8a4186d4ca8dec874ce75b902c087630 *R/get_robust_vcxt_panel.R
 5d11eafb8bcb9535593957b4da60612f *R/get_std_err.R
-1f50cec322099b9446cdad80d38acb89 *R/get_std_err_tsls.R
+e4c26a9dcf277c780f0dfa276165bfba *R/get_std_err_tsls.R
 d823080871877a113144542a9a7f99a9 *R/get_vals_switching.R
 07aab11f60fe8d42d0de353c778c086b *R/get_var_lagcrit.R
 0c08c2d3d573ff4043dbfe55afc86840 *R/lp_lin.R
@@ -27,15 +27,15 @@ a64c006f64f8e88a316359c88485245d *R/plot_lin.R
 21fefe5732b92065ad46233e93ec27ea *R/plot_nl.R
 47580fa210c04320718603915f98290f *R/zzz.R
 0b016c99ed52b56af754f406f5a7df2f *README.md
-4454e632feb75ce4f508807d50b3b12f *build/partial.rdb
-99a112157ea63e30ef80e6dbaee2708b *build/vignette.rds
+1bf18d9c216b8d95033f0bd2fe2906b2 *build/partial.rdb
+7eceaffdb33342ac84a2e0cd3f60240d *build/vignette.rds
 448707bc6d57f8c4147f4aaef49dc304 *data/ag_data.RData
 615367bb4534be215f5b375024fc2523 *data/interest_rules_var_data.RData
 0fef9a55d268844695b2cd24d3988618 *data/monetary_var_data.RData
 949a62b1e4728b8b33eb80a0954332a2 *inst/CITATION
 674884cf719fdaf1d2e61723d7754ffa *inst/doc/lpirfs_vignette.R
 44c83e92ceec98c6b3f565b3c34204ff *inst/doc/lpirfs_vignette.Rmd
-ba03e46e5ab00d9029fae68f0b5418e7 *inst/doc/lpirfs_vignette.html
+7e23f2d352141d7e05e61600c74df946 *inst/doc/lpirfs_vignette.html
 8b4631f1a3e36a196e491c08036d8bef *man/ag_data.Rd
 e6ea9a847415d6f685c9eee4a3f2349f *man/create_lags.Rd
 5b3daf959d335c8f77fb15d1f30115f2 *man/create_lin_data.Rd

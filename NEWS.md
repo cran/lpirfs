@@ -1,3 +1,10 @@
+# lpirfs 0.2.6
+
+* Fixed the confidence bands of `lp_lin()` and `lp_nl()`, which ignored the 
+covariances between the coefficients. Depending on the signs in the Cholesky 
+shock matrix, the bands could be too wide or too narrow. They now use the variance 
+of the linear combination, as in Jordà (2005). All point estimates and the bands of the last variable in the ordering are unchanged.
+
 # lpirfs 0.2.5
 
 * Fixed bug [#50](https://github.com/AdaemmerP/lpirfs/issues/50) for computing the 
